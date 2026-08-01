@@ -1,0 +1,394 @@
+/* public-sans-100 - latin */
+@font-face {
+    font-display: swap;
+    /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Public Sans';
+    font-style: normal;
+    font-weight: 100;
+    src: url('../fonts/public-sans-v21-latin-100.woff2') format('woff2');
+    /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* public-sans-200 - latin */
+@font-face {
+    font-display: swap;
+    /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Public Sans';
+    font-style: normal;
+    font-weight: 200;
+    src: url('../fonts/public-sans-v21-latin-200.woff2') format('woff2');
+    /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* public-sans-300 - latin */
+@font-face {
+    font-display: swap;
+    /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Public Sans';
+    font-style: normal;
+    font-weight: 300;
+    src: url('../fonts/public-sans-v21-latin-300.woff2') format('woff2');
+    /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* public-sans-regular - latin */
+@font-face {
+    font-display: swap;
+    /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Public Sans';
+    font-style: normal;
+    font-weight: 400;
+    src: url('../fonts/public-sans-v21-latin-regular.woff2') format('woff2');
+    /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* public-sans-500 - latin */
+@font-face {
+    font-display: swap;
+    /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Public Sans';
+    font-style: normal;
+    font-weight: 500;
+    src: url('../fonts/public-sans-v21-latin-500.woff2') format('woff2');
+    /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* public-sans-600 - latin */
+@font-face {
+    font-display: swap;
+    /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Public Sans';
+    font-style: normal;
+    font-weight: 600;
+    src: url('../fonts/public-sans-v21-latin-600.woff2') format('woff2');
+    /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* public-sans-700 - latin */
+@font-face {
+    font-display: swap;
+    /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Public Sans';
+    font-style: normal;
+    font-weight: 700;
+    src: url('../fonts/public-sans-v21-latin-700.woff2') format('woff2');
+    /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* public-sans-800 - latin */
+@font-face {
+    font-display: swap;
+    /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Public Sans';
+    font-style: normal;
+    font-weight: 800;
+    src: url('../fonts/public-sans-v21-latin-800.woff2') format('woff2');
+    /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* public-sans-900 - latin */
+@font-face {
+    font-display: swap;
+    /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Public Sans';
+    font-style: normal;
+    font-weight: 900;
+    src: url('../fonts/public-sans-v21-latin-900.woff2') format('woff2');
+    /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+*/ {
+    margin: 0;
+    padding: 0;
+}
+
+ul {
+    list-style-type: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+.container {
+    max-width: 1110px;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+
+
+
+
+/* header */
+
+.header {
+    background: #FFFFFF;
+}
+
+.header-inner {
+    padding: 18px 0px;
+}
+
+.header-list {}
+
+.header-item-link {
+    font-family: Public Sans;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: -0.11px;
+    color: #9597A5;
+}
+
+.header-btn {
+    background: linear-gradient(135deg, #33D35E 0%, #2AB6D9 99.58%);
+    border: none;
+    font-family: Public Sans;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 28px;
+    letter-spacing: 0px;
+    color: white;
+    padding: 8px 35px;
+    border-radius: 22px;
+}
+
+/* hero */
+.hero {
+    background-color: #fafafa;
+}
+
+.hero-inner {
+    padding-top: 170px;
+    padding-bottom: 170px;
+}
+
+.hero-box {
+    max-width: 447px;
+}
+
+.hero-title {
+    font-family: Public Sans;
+    font-weight: 100;
+    font-size: 56px;
+    leading-trim: NONE;
+    line-height: 64px;
+    letter-spacing: -1px;
+    color: #2D314D;
+    margin-bottom: 24px;
+}
+
+.hero-text {
+    font-family: Public Sans;
+    font-weight: 400;
+    font-size: 18px;
+    leading-trim: NONE;
+    line-height: 28px;
+    letter-spacing: -0.28px;
+    mbfont-family: Public Sans;
+    font-weight: 400;
+    font-size: 18px;
+    leading-trim: NONE;
+    line-height: 28px;
+    letter-spacing: -0.28px;
+    margin-bottom: 36px;
+    color: #9597A5;
+}
+
+.header-btn:hover {
+    cursor: pointer;
+    background: linear-gradient(135deg, #3340d3 0%, #ff0000c8 99.58%);
+}
+
+.header-btn:active {
+    cursor: pointer;
+    background: linear-gradient(135deg, #d333ae 0%, #d4ff00 99.58%);
+}
+
+
+/* hero */
+/* service */
+.serice {
+    background-color: #f4f5f7;
+}
+
+.service-inner {
+    padding-top: 96px;
+    padding-bottom: 94px;
+}
+
+.service-title {
+    font-family: Public Sans;
+    font-weight: 100;
+    font-size: 40px;
+    leading-trim: NONE;
+    line-height: 64px;
+    letter-spacing: -0.71px;
+    margin-bottom: 16px;
+    color: #2D314D;
+}
+
+.service-text {
+    max-width: 635px;
+    font-family: Public Sans;
+    font-weight: 400;
+    font-size: 18px;
+    leading-trim: NONE;
+    line-height: 28px;
+    letter-spacing: -0.28px;
+
+}
+
+.service-box {
+    margin-top: 72px;
+}
+
+.service-card {
+    max-width: 255px;
+}
+
+.service-img {
+    margin-bottom: 40px;
+}
+
+.service-card-title {
+    font-family: Public Sans;
+    font-weight: 100;
+    font-size: 24px;
+    leading-trim: NONE;
+    line-height: 28px;
+    letter-spacing: -0.43px;
+
+    margin-bottom: 26px;
+    color: #2D314D;
+}
+
+.service-card-text {
+    font-family: Public Sans;
+    font-weight: 400;
+    font-size: 16px;
+    leading-trim: NONE;
+    line-height: 26px;
+    letter-spacing: -0.25px;
+    color: #9597A5;
+}
+
+/* articl */
+.articl {
+    background-color: #fafafa;
+}
+
+.articl-inner {
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.articl-title {
+    font-family: Public Sans;
+    font-weight: 100;
+    font-size: 40px;
+    leading-trim: NONE;
+    line-height: 64px;
+    letter-spacing: -0.71px;
+    margin-bottom: 40px;
+    color: #2D314D;
+}
+
+.articl-box {}
+
+.articl-card {
+    background-color: #ffffff;
+    max-width: 255px;
+}
+
+.articl-img {}
+
+.articl-card-inner {
+    padding: 24px;
+}
+
+.articl-text {
+    font-family: Public Sans;
+    font-weight: 400;
+    font-size: 10px;
+    leading-trim: NONE;
+    line-height: 18px;
+    letter-spacing: -0.16px;
+    margin-bottom: 8px;
+    color: #9597A5;
+}
+
+.articl-card-title {
+    font-family: Public Sans;
+    font-weight: 100;
+    font-size: 16px;
+    leading-trim: NONE;
+    line-height: 20px;
+    letter-spacing: -0.29px;
+    margin-bottom: 8px;
+    color: #2D314D;
+}
+
+.articl-card-bottom {
+    font-family: Public Sans;
+    font-weight: 400;
+    font-size: 13px;
+    leading-trim: NONE;
+    line-height: 18px;
+    letter-spacing: -0.2px;
+    color: #9597A5;
+}
+
+/* footer */
+.footer {
+    background: #2D314D;
+}
+
+.footer-inner {
+    padding: 48px 0px;
+}
+
+.footer-left {}
+
+.footer-forst-box {}
+
+.footer-logo {
+    margin-bottom: 55px;
+}
+
+.footer-list {}
+
+.footer-item {}
+
+.footer-item-link {}
+
+.footer-second-box {}
+
+.footer-nav-link {
+    font-family: Public Sans;
+    font-weight: 400;
+    font-size: 15px;
+    leading-trim: NONE;
+    line-height: 26px;
+    letter-spacing: -0.23px;
+    color: white;
+}
+
+.footer-right-text {
+    font-family: Public Sans;
+    font-weight: 400;
+    font-size: 15px;
+    leading-trim: NONE;
+    line-height: 26px;
+    letter-spacing: -0.23px;
+    text-align: right;
+    color: white;
+    opacity: 50%;
+}
+
+.footer-btn {
+    margin-bottom: 24px;
+}
+
+.footeer-right {}
